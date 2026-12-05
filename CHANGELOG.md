@@ -2,6 +2,12 @@
 
 Releases of the KubeWatcher agent chart, newest first. The same notes are on each GitHub release.
 
+## 0.2.2 - 2026-12-05
+
+The agent reports a new namespace within seconds and logs its connection, enrolment, scope and tasks.
+
+Full diff: https://github.com/kubewatcher/charts/compare/v0.2.1...v0.2.2
+
 ## 0.2.1 - 2026-11-22
 
 The agent image and chart now live in the kubewatcher organization on Docker Hub; the chart is renamed cluster-agent-chart. The agent itself is unchanged.

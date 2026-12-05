@@ -4,7 +4,7 @@ Installs the KubeWatcher agent: it watches the cluster **read-only**, streams si
 outbound mTLS gRPC connection, and runs signed, typed tasks.
 
 ```bash
-helm install kubewatcher-agent oci://registry-1.docker.io/kubewatcher/cluster-agent-chart --version 0.2.1 \
+helm install kubewatcher-agent oci://registry-1.docker.io/kubewatcher/cluster-agent-chart --version 0.2.2 \
   -n kubewatcher-system --create-namespace \
   -f https://kubewatcher.com/v1/enroll/<single-use token from the dashboard>/values.yaml
 ```

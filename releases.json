@@ -2,6 +2,15 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.2.2",
+      "released_at": "2026-12-05T18:24:52Z",
+      "severity": "normal",
+      "rbac_changed": false,
+      "summary": "The agent reports a new namespace within seconds and logs its connection, enrolment, scope and tasks.",
+      "notes_url": "https://github.com/kubewatcher/charts/releases/tag/v0.2.2",
+      "compare_url": "https://github.com/kubewatcher/charts/compare/v0.2.1...v0.2.2"
+    },
+    {
       "version": "0.2.1",
       "released_at": "2026-11-22T13:19:20Z",
       "severity": "normal",
