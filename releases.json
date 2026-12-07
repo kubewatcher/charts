@@ -2,6 +2,15 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.2.3",
+      "released_at": "2026-12-07T03:16:21Z",
+      "severity": "normal",
+      "rbac_changed": false,
+      "summary": "The agent warns at start about settings it cannot read and uses their defaults.",
+      "notes_url": "https://github.com/kubewatcher/charts/releases/tag/v0.2.3",
+      "compare_url": "https://github.com/kubewatcher/charts/compare/v0.2.2...v0.2.3"
+    },
+    {
       "version": "0.2.2",
       "released_at": "2026-12-05T18:24:52Z",
       "severity": "normal",

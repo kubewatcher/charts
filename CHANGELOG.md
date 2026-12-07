@@ -2,6 +2,12 @@
 
 Releases of the KubeWatcher agent chart, newest first. The same notes are on each GitHub release.
 
+## 0.2.3 - 2026-12-07
+
+The agent warns at start about settings it cannot read and uses their defaults.
+
+Full diff: https://github.com/kubewatcher/charts/compare/v0.2.2...v0.2.3
+
 ## 0.2.2 - 2026-12-05
 
 The agent reports a new namespace within seconds and logs its connection, enrolment, scope and tasks.
