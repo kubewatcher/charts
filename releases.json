@@ -2,6 +2,15 @@
   "schema_version": 1,
   "releases": [
     {
+      "version": "0.2.4",
+      "released_at": "2026-12-18T02:09:21Z",
+      "severity": "security",
+      "rbac_changed": false,
+      "summary": "Updates golang.org/x/net to fix GO-2026-7051, reachable through the agent's pod log reads.",
+      "notes_url": "https://github.com/kubewatcher/charts/releases/tag/v0.2.4",
+      "compare_url": "https://github.com/kubewatcher/charts/compare/v0.2.3...v0.2.4"
+    },
+    {
       "version": "0.2.3",
       "released_at": "2026-12-07T03:16:21Z",
       "severity": "normal",

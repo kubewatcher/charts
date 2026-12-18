@@ -2,6 +2,14 @@
 
 Releases of the KubeWatcher agent chart, newest first. The same notes are on each GitHub release.
 
+## 0.2.4 - 2026-12-18
+
+Updates golang.org/x/net to fix GO-2026-7051, reachable through the agent's pod log reads.
+
+This release fixes a vulnerability. Upgrade soon.
+
+Full diff: https://github.com/kubewatcher/charts/compare/v0.2.3...v0.2.4
+
 ## 0.2.3 - 2026-12-07
 
 The agent warns at start about settings it cannot read and uses their defaults.
